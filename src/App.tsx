@@ -7,6 +7,7 @@ import About from "./pages/About/About";
 import Contact from "./pages/Contact/Contact";
 import Vestige from "./pages/Vestige/Vestige";
 import Necklaces from "./pages/Archive/Necklaces";
+import Diamonds from "./pages/Archive/Diamonds";
 import Bracelets from "./pages/Archive/Bracelets";
 import Earrings from "./pages/Archive/Earrings";
 import BellyChains from "./pages/Archive/BellyChains";
@@ -186,6 +187,24 @@ function AnimatedRoutes() {
                 transition={pageTransition}
               >
                 <HighEndPearlDesigns />
+              </motion.main>
+            </SiteLayout>
+          }
+        />
+
+        <Route
+          path="/archive/diamonds"
+          element={
+            <SiteLayout>
+              <motion.main
+                className="min-h-screen"
+                initial="initial"
+                animate="animate"
+                exit="exit"
+                variants={pageVariants}
+                transition={pageTransition}
+              >
+                <Diamonds />
               </motion.main>
             </SiteLayout>
           }
