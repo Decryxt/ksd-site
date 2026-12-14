@@ -103,7 +103,8 @@ function isBaseCategory(category: ExtendedCategoryKey): category is CategoryKey 
     category === "necklaces" ||
     category === "bracelets" ||
     category === "earrings" ||
-    category === "high-end-pearls"
+    category === "high-end-pearls" ||
+    category === "diamonds"
   );
 }
 
@@ -117,6 +118,8 @@ function categoryLabel(category: ExtendedCategoryKey) {
       return "Earrings";
     case "high-end-pearls":
       return "High End Pearl Designs";
+    case "diamonds":
+      return "Diamonds";
     case "belly-chains":
       return "Belly Chains";
     case "hand-chains":
@@ -138,6 +141,8 @@ function categoryBackHref(category: ExtendedCategoryKey) {
       return "/archive/earrings";
     case "high-end-pearls":
       return "/archive/high-end-pearl-designs";
+    case "diamonds":
+      return "/archive/diamonds";
     case "belly-chains":
       return "/body-jewelry/belly-chains";
     case "hand-chains":
@@ -199,6 +204,12 @@ const earringHeroModules = import.meta.glob(
 ) as Record<string, string>;
 const earringHeroBySlug = buildHeroMap(earringHeroModules);
 
+const diamondHeroModules = import.meta.glob(
+  "../../assets/products/diamonds/Hero/*.{png,jpg,jpeg,webp}",
+  { eager: true, import: "default" }
+) as Record<string, string>;
+const diamondHeroBySlug = buildHeroMap(diamondHeroModules);
+
 const highEndPearlsHeroModulesA = import.meta.glob(
   "../../assets/products/high-end-pearls/Hero/*.{png,jpg,jpeg,webp}",
   { eager: true, import: "default" }
@@ -236,6 +247,7 @@ const heroByCategory: Record<ExtendedCategoryKey, Record<string, string>> = {
   necklaces: necklaceHeroBySlug,
   bracelets: braceletHeroBySlug,
   earrings: earringHeroBySlug,
+  diamonds: diamondHeroBySlug,
   "high-end-pearls": highEndPearlsHeroBySlug,
   "belly-chains": bellyChainsHeroBySlug,
   "hand-chains": handChainsHeroBySlug,
