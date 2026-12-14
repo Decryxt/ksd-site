@@ -1,4 +1,4 @@
-export type CategoryKey = "necklaces" | "bracelets" | "earrings" | "belly-chains" | "anklets" | "high-end-pearls";
+export type CategoryKey = "necklaces" | "bracelets" | "earrings" | "belly-chains" | "anklets" | "diamonds" | "high-end-pearls";
 
 export type ProductCopy = {
   title?: string;
@@ -1458,6 +1458,9 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
   },
+
+  "diamonds": {
+  }
 };
 
 export function getFallbackCopy(category: CategoryKey) {
