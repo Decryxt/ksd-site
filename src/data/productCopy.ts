@@ -1460,6 +1460,108 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
   },
 
   "diamonds": {
+    "diamond-cross-necklace": {
+      price: 193,
+
+      squareVariationId: "TR6WTXDPR44ADXYQZR5CLHV3",
+
+      status: "active",
+
+      shortDescription:
+        "A delicate 14k gold cross adorned with six brilliant lab-grown diamonds—a timeless symbol of faith and understated elegance.",
+
+      description:
+        "The Diamond Cross Necklace is a meaningful expression of faith and timeless beauty. Six brilliant round lab-grown diamonds come together in a delicate cross, each held in a fine prong setting and connected by slender 14k gold bars. Its light, airy silhouette allows the diamonds to catch the light beautifully, creating a subtle yet captivating sparkle. Finished with a smooth gold bail, this versatile pendant can be worn on its own or layered with your favorite necklaces. Understated and deeply personal, it is a piece to treasure every day.",
+
+      details: [
+        "14k gold",
+        "Six round lab-grown diamonds",
+        "0.071ct total diamond weight",
+        "Five 1.3mm round diamonds",
+        "One 1.8mm round center diamond",
+        "SI diamond clarity",
+        "GH color grade for center diamond",
+        "Fine prong settings",
+        "Gold weight: 0.218g",
+        "Smooth pendant bail",
+        "Pendant only; chain sold separately",
+      ],
+    },
+
+    "double-diamond-earrings": {
+      price: 298,
+
+      squareVariationId: "QHLKXAPO4WTX33Q23FM35BG3",
+
+      status: "active",
+
+      shortDescription:
+        "Delicate 14k gold drop earrings featuring brilliant lab-grown diamonds and luminous white pearls suspended from fine gold chains.",
+
+      description:
+        "The Double Diamond Earrings bring together the brilliance of lab-grown diamonds and the soft, romantic glow of pearls. Each earring features a sparkling round diamond set in polished 14k gold, with a delicate chain cascading down to a luminous white pearl. The graceful movement of the pearl drops creates an effortlessly elegant silhouette, blending modern brilliance with timeless coastal sophistication. Perfect for special occasions or adding a touch of understated luxury to everyday wear.",
+
+      details: [
+        "14k gold",
+        "Round lab-grown diamonds",
+        "Luminous white pearl drops",
+        "Delicate diamond-cut gold chains",
+        "Fine prong diamond settings",
+        "Gold weight: 0.4336g",
+        "Chain length: 9mm per earring",
+      ],
+    },
+
+    "diamond-and-pearl-necklace": {
+      price: 719,
+
+      squareVariationId: "VM377V6AB2V343FVAVSY6CKQ",
+
+      status: "active",
+
+      shortDescription:
+        "A delicate 14k gold necklace pairing a brilliant round lab-grown diamond with a luminous white pearl.",
+
+      description:
+        "The Diamond and Pearl Necklace is a timeless pairing of brilliance and softness. Featuring a 0.135-carat round lab-grown diamond nestled beside a luminous white pearl, this delicate necklace balances sparkling fire with a soft, romantic glow. Suspended on a fine 14k gold diamond-cut cross chain, the two stones create a minimalist silhouette with effortless coastal elegance. Designed for everyday wear or layering with your favorite gold pieces, this necklace is a modern heirloom that feels equally at home at a sunlit celebration or an intimate evening.",
+
+      details: [
+        "14k gold",
+        "0.135ct round lab-grown diamond",
+        "GH diamond color",
+        "SI diamond clarity",
+        "3.2mm round diamond",
+        "3–3.5mm white pearl",
+        "0.25 × 1.0mm diamond-cut cross chain",
+        "Gold weight: 1.38g",
+        "16-inch chain with 2-inch extender",
+        "Three adjustable loops",
+      ],
+    },
+
+    "diamond-bezel-pendant": {
+      price: 505,
+
+      squareVariationId: "2NOJNFEH2ADTQNQH2YEGTCHL",
+
+      status: "active",
+
+      shortDescription:
+        "A refined 14k yellow gold pendant featuring a luminous 1ct emerald-cut lab-grown diamond, accented by delicate round diamonds.",
+
+      description:
+        "The Diamond Bezel Pendant is a timeless expression of understated luxury. Featuring a striking 1-carat emerald-cut lab-grown diamond, this piece is framed by a sculptural 14k yellow gold setting with delicate round diamond accents. The interplay of polished gold and brilliant diamond details creates an effortlessly elegant silhouette. Designed to complement your favorite gold chain, this pendant brings a touch of refined brilliance to everyday styling and special occasions alike.",
+
+      details: [
+        "14k yellow gold",
+        "1ct emerald-cut lab-grown center diamond",
+        "Round diamond accents totaling 0.035ctw",
+        "EFG diamond color",
+        "VS+ diamond clarity",
+        "Sculptural bezel-style setting",
+        "Pendant only; chain not included",
+      ],
+    },
   }
 };
 
