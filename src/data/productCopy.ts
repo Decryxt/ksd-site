@@ -613,6 +613,29 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "golden-butterfly-pearl-necklace": {
+      price: 85,
+
+      squareVariationId: "WSQQHWACBEEXNFNNK3LLSELM",
+
+      status: "active",
+
+      shortDescription:
+        "A golden beaded necklace featuring a luminous freshwater pearl and a sculptural butterfly accent.",
+
+      description:
+        "The Golden Butterfly Pearl Necklace captures the beauty of nature in a warm, golden silhouette. A luminous freshwater pearl rests beside a polished gold butterfly, creating a delicate focal point along a strand of gold-plated beads. Subtle variations in bead size and texture add dimension and character, while the butterfly brings a playful, free-spirited touch. Effortlessly elegant on its own or layered with your favorite necklaces, this piece embodies the charm of sun-drenched coastal days.",
+
+      details: [
+        "Luminous freshwater pearl",
+        "Sculptural gold butterfly accent",
+        "18k gold-plated beads",
+        "Select 14k gold-plated beads",
+        "Mixed bead sizes and textures",
+        "19-inch necklace length",
+      ],
+    },
+
     "pink-solstice-necklace": {
       price: 80,
 
