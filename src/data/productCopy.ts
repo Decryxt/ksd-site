@@ -590,6 +590,29 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-luxe-necklace": {
+      price: 120,
+
+      squareVariationId: "PD63FHSRJ73FGCBIMDI4FOYP",
+
+      status: "active",
+
+      shortDescription:
+        "A timeless strand of polished 18k gold-plated beads, finished with an adjustable clasp and delicate star detail.",
+
+      description:
+        "The Luxe Necklace is a refined statement in effortless golden elegance. A continuous strand of luminous, polished 18k gold-plated beads creates a beautifully timeless silhouette with a rich, radiant finish. Designed for versatility, this necklace features an adjustable clasp with a delicate star ending, allowing it to sit beautifully on its own or alongside your favorite layered pieces. From sun-drenched afternoons to elevated evenings, The Luxe Necklace brings a touch of coastal glamour to every look.",
+
+      details: [
+        "18k gold-plated beads",
+        "Polished, luminous gold finish",
+        "19-inch total length",
+        "Adjustable clasp with 2-inch shortening option",
+        "Delicate star finishing detail",
+        "Designed for effortless layering",
+      ],
+    },
+
     "star-of-the-sea-necklace": {
       price: 45,
 
