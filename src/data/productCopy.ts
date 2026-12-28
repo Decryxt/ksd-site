@@ -613,6 +613,31 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "pink-solstice-necklace": {
+      price: 80,
+
+      squareVariationId: "RFABLPIUGJWFSR5ZFYVPV4CK",
+
+      status: "active",
+
+      collection: "southern-solstice",
+
+      shortDescription:
+        "Vibrant pink beads mingle with polished 18k gold-plated accents in a playful necklace inspired by sun-drenched coastal days.",
+
+      description:
+        "The Pink Solstice Necklace brings a vibrant pop of color to effortless coastal styling. A strand of rich pink beads is thoughtfully accented with varying sizes of polished 18k gold-plated beads, creating a beautiful balance of color, texture, and golden radiance. Its playful silhouette captures the spirit of endless summer, while its delicate proportions make it perfect for everyday wear. Wear it alone for a colorful statement or layer it with your favorite gold necklaces for a collected, sun-kissed look.",
+
+      details: [
+        "Vibrant pink beaded design",
+        "18k gold-plated accent beads",
+        "Mixed bead sizes",
+        "Polished golden finish",
+        "17-inch necklace length",
+        "Perfect for everyday wear and layering",
+      ],
+    },
+
     "star-of-the-sea-necklace": {
       price: 45,
 
