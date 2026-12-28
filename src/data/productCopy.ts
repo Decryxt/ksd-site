@@ -1511,7 +1511,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
 
       squareVariationId: "TR6WTXDPR44ADXYQZR5CLHV3",
 
-      status: "active",
+      status: "sold-out",
 
       shortDescription:
         "A delicate 14k gold cross adorned with six brilliant lab-grown diamonds—a timeless symbol of faith and understated elegance.",
