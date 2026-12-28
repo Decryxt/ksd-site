@@ -832,6 +832,28 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-lucy-bracelet": {
+      price: 75,
+
+      squareVariationId: "JYZJCUMYLBLRWQQG7MMPJXYS",
+
+      status: "active",
+
+      shortDescription:
+        "A radiant strand of golden beads adorned with intricate sunburst detailing—timeless, refined, and effortlessly luminous.",
+
+      description:
+        "The Lucy Bracelet captures the warmth of golden sunlight in a beautifully understated silhouette. Featuring polished, rounded golden beads with sculpted sunburst detailing, each element reflects light with subtle dimension and brilliance. Inspired by sun-drenched coastlines and vintage heirloom jewelry, Lucy brings an elegant sense of texture to your everyday collection. Wear it alone for a refined statement or layer it with your favorite pearls and golden essentials.",
+
+      details: [
+        "Polished golden beads",
+        "Intricate sunburst detailing",
+        "Vintage-inspired silhouette",
+        "Luminous, dimensional finish",
+        "Designed for effortless everyday layering",
+      ],
+    },
+
     "shelly-bracelet": {
       price: 55,
 
