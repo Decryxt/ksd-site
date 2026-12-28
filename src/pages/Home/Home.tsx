@@ -1,4 +1,3 @@
-
 import {
   motion,
   useMotionValueEvent,
@@ -8,22 +7,27 @@ import {
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import hero from "../../assets/MainHero.png";
+import hero from "../../assets/MainHero3.png";
 import heroLogo from "../../assets/KSDTransparentWhite.png";
 
-import MoonstonePendant from "../../assets/products/necklaces/Moonstone Pendant Necklace.jpg";
-import goldenSpur from "../../assets/products/bracelets/Golden Spur Bracelet.jpg";
-import FlutterNecklace from "../../assets/products/necklaces/Flutter Necklace.jpg";
-import shesFromTexas from "../../assets/products/necklaces/Shes From Texas Necklace.jpg";
+import diamondPearl from "../../assets/products/diamonds/Diamond And Pearl Necklace.png";
+import diamondBezel from "../../assets/products/diamonds/Diamond Bezel Pendant.png";
+import diamondCross from "../../assets/products/diamonds/Diamond Cross Necklace.png";
+import doubleDiamond from "../../assets/products/diamonds/Double Diamond Earrings.png";
 
 const luxuryEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
+
+const diamonds = [
+  { name: "Diamond & Pearl Necklace", image: diamondPearl, slug: "diamond-and-pearl-necklace", price: 719 },
+  { name: "Diamond Bezel Pendant", image: diamondBezel, slug: "diamond-bezel-pendant", price: 505 },
+  { name: "Diamond Cross Necklace", image: diamondCross, slug: "diamond-cross-necklace", price: 193 },
+  { name: "Double Diamond Earrings", image: doubleDiamond, slug: "double-diamond-earrings", price: 298 },
+];
 
 export default function Home() {
   const navigate = useNavigate();
   const { scrollY } = useScroll();
-
   const [hasScrolled, setHasScrolled] = useState(false);
-  const [isNavigating, setIsNavigating] = useState(false);
 
   useMotionValueEvent(scrollY, "change", (latest) => {
     if (!hasScrolled && latest > 2) setHasScrolled(true);
@@ -33,23 +37,13 @@ export default function Home() {
   const overlayOpacity = useTransform(scrollY, [0, 35], [1, 0]);
   const overlayY = useTransform(scrollY, [0, 35], [0, -10]);
 
-  function handleViewSouthernSolstice() {
-    setIsNavigating(true);
-
-    window.setTimeout(() => {
-      navigate(
-        "/product/bracelets/golden-spur-bracelet?img=%2Fassets%2FGolden%2520Spur%2520Bracelet-DODqSCu-.jpg"
-      );
-    }, 650);
-  }
-
   return (
     <div className="-mt-16">
       <motion.div
         initial={false}
         animate={{
-          opacity: isNavigating ? 1 : 0,
-          pointerEvents: isNavigating ? "auto" : "none",
+          opacity: 0,
+          pointerEvents: "none",
         }}
         transition={{ duration: 0.55, ease: luxuryEase }}
         className="fixed inset-0 z-[100] bg-white"
@@ -91,290 +85,89 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* SHE'S FROM TEXAS */}
-      <section className="relative overflow-hidden border-t border-black/10 bg-[#f8f4ed]">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(199,127,69,0.15),transparent_35%),linear-gradient(180deg,#faf7f1_0%,#f2eadf_100%)]" />
+      {/* DIAMOND COLLECTION */}
+      <section className="overflow-hidden bg-[#171513] text-[#f4eee5]">
+        <div className="mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-28">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: luxuryEase }}
+            className="mb-12 text-center"
+          >
+            <p className="text-[10px] uppercase tracking-[0.38em] text-[#c7a56b]">
+              The Diamond Collection
+            </p>
+            <h2 className="mt-4 text-5xl leading-tight md:text-7xl"
+                style={{ fontFamily: '"Perandory", serif' }}>
+              A little more brilliance
+            </h2>
+            <div className="mx-auto mt-6 h-px w-20 bg-[#c7a56b]/60" />
+            <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-[#f4eee5]/75 md:text-base">
+              Discover our collection of lab-grown diamonds, luminous pearls,
+              and delicate gold details, made for moments worth celebrating.
+            </p>
+          </motion.div>
 
-        <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-32">
-          <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
-            {/* PRODUCT IMAGE */}
-            <motion.div
-              initial={{ opacity: 0, x: -35, scale: 0.98 }}
-              whileInView={{ opacity: 1, x: 0, scale: 1 }}
-              viewport={{ once: true, amount: 0.25 }}
-              transition={{ duration: 1, ease: luxuryEase }}
-              className="relative"
-            >
-              <div className="absolute -inset-5 rounded-[2.5rem] bg-[#c77f45]/10 blur-2xl" />
-
-              <div className="relative overflow-hidden rounded-[2rem] border border-[#c77f45]/20 bg-white shadow-[0_28px_90px_rgba(86,55,31,0.14)]">
-                <img
-                  src={shesFromTexas}
-                  alt="She's From Texas Necklace"
-                  className="aspect-[4/5] w-full object-cover"
-                />
-
-                <div className="absolute left-5 top-5 rounded-full border border-white/40 bg-black/20 px-5 py-2 text-[10px] uppercase tracking-[0.3em] text-white backdrop-blur-md">
-                  New Arrival
-                </div>
-              </div>
-            </motion.div>
-
-            {/* PRODUCT TEXT */}
-            <motion.div
-              initial={{ opacity: 0, x: 35 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 1, delay: 0.08, ease: luxuryEase }}
-              className="relative"
-            >
-              <div className="text-[10px] uppercase tracking-[0.45em] text-[#8f472a]/65 md:text-[11px]">
-                A Texas Original
-              </div>
-
-              <h2
-                className="mt-6 text-5xl uppercase leading-[0.9] tracking-[0.04em] text-[#4a2b1d] md:text-7xl"
-                style={{ fontFamily: '"Durango Western", serif' }}
-              >
-                Shes From
-                <br />
-                Texas
-              </h2>
-
-              <div className="mt-8 h-px w-24 bg-[#8f472a]/30" />
-
-              <p className="mt-8 max-w-xl text-sm leading-relaxed text-black/60 md:text-base">
-                Made for the woman who carries a little Texas wherever she
-                goes. The She&apos;s From Texas Necklace blends Western spirit
-                with refined feminine detail — a keepsake designed to feel
-                personal, polished, and unmistakably Southern.
-              </p>
-
-              <p className="mt-5 max-w-xl text-sm leading-relaxed text-black/50">
-                A new signature piece from Katherine Sterling Designs,
-                inspired by home, heritage, and the places that become part of
-                who we are.
-              </p>
-
-              <motion.a
-                href="https://www.katherinesterlingdesigns.com/product/necklaces/shes-from-texas-necklace?img=%2Fassets%2FShes%2520From%2520Texas%2520Necklace-D3va1Kb9.jpg"
-                initial={{ opacity: 0, y: 14 }}
+          <div className="grid grid-cols-2 gap-x-4 gap-y-8 md:grid-cols-4 md:gap-6">
+            {diamonds.map((product, index) => (
+              <motion.button
+                key={product.slug}
+                type="button"
+                onClick={() => navigate(`/product/diamonds/${product.slug}?img=${encodeURIComponent(product.image)}`)}
+                initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.4 }}
-                whileHover={{ y: -2, scale: 1.015 }}
-                whileTap={{ scale: 0.985 }}
-                transition={{ duration: 0.32, ease: luxuryEase }}
-                className="mt-9 inline-flex items-center justify-center rounded-full border border-[#8f472a] px-7 py-3 text-[11px] uppercase tracking-[0.3em] text-[#8f472a] transition hover:bg-[#8f472a] hover:text-white"
+                viewport={{ once: true, amount: 0.15 }}
+                transition={{ duration: 0.7, delay: index * 0.07, ease: luxuryEase }}
+                className="group text-left"
               >
-                Shop the Necklace
-              </motion.a>
-            </motion.div>
+                <div className="overflow-hidden border border-[#c7a56b]/20 bg-[#26221e]">
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className="aspect-[3/4] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <h3 className="mt-4 text-lg leading-snug md:text-xl"
+                    style={{ fontFamily: '"Perandory", serif' }}>
+                  {product.name}
+                </h3>
+                <p className="mt-1 text-sm text-[#c7a56b]">{"$"}{product.price}</p>
+              </motion.button>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* SOUTHERN SOLSTICE */}
-      <section className="relative overflow-hidden border-t border-black/10 bg-[#f7efe4]">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(199,127,69,0.28),transparent_42%),linear-gradient(180deg,rgba(255,255,255,0.55),rgba(247,239,228,1))]" />
-
-        <div className="pointer-events-none absolute -left-24 top-20 h-72 w-72 rounded-full bg-[#c77f45]/20 blur-3xl" />
-        <div className="pointer-events-none absolute -right-20 bottom-10 h-80 w-80 rounded-full bg-[#9f4f2c]/20 blur-3xl" />
-
-        <div className="relative mx-auto max-w-6xl px-6 py-28 md:py-36">
-          <motion.div
-            initial={{ opacity: 0, y: 34 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.35 }}
-            transition={{ duration: 1, ease: luxuryEase }}
-            className="mb-16 text-center"
-          >
-            <div className="text-[11px] uppercase tracking-[0.45em] text-black/45">
-              New Collection
-            </div>
-
-            <h2
-              className="mt-6 text-6xl uppercase leading-[0.9] tracking-[0.04em] text-[#8f472a] md:text-8xl lg:text-9xl"
-              style={{ fontFamily: '"Durango Western", serif' }}
-            >
-              Southern
-              <br />
-              Solstice
-            </h2>
-
-            <p className="mx-auto mt-7 max-w-2xl text-sm leading-relaxed text-black/60 md:text-base">
-              A sun-warmed collection inspired by Alyssa’s Texas roots —
-              polished gold, feminine keepsakes, Western romance, and heirloom
-              details shaped by Southern light.
-            </p>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 42, scale: 0.985 }}
-            whileInView={{ opacity: 1, y: 0, scale: 1 }}
-            viewport={{ once: true, amount: 0.22 }}
-            transition={{ duration: 1, ease: luxuryEase }}
-            className="relative overflow-hidden rounded-[2rem] border border-[#c77f45]/35 bg-white/80 shadow-[0_28px_90px_rgba(143,71,42,0.18)] backdrop-blur"
-          >
-            <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(199,127,69,0.16)_0%,rgba(255,244,224,0.65)_30%,rgba(177,98,51,0.14)_55%,rgba(255,239,218,0.72)_80%,rgba(199,127,69,0.16)_100%)]" />
-
-            <div className="relative grid grid-cols-1 md:grid-cols-2">
-              {/* PRODUCT COLLAGE */}
-              <div className="relative min-h-[560px] overflow-hidden bg-[#3a2118] md:min-h-[680px]">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(255,211,142,0.45),transparent_34%),linear-gradient(145deg,#2a1711,#8f472a_48%,#d59a61)]" />
-
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.94, rotate: -2 }}
-                  whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
-                  viewport={{ once: true, amount: 0.35 }}
-                  transition={{ duration: 1.05, delay: 0.1, ease: luxuryEase }}
-                  className="absolute left-[9%] top-[10%] h-[52%] w-[58%] overflow-hidden rounded-[1.5rem] border border-white/25 bg-white shadow-[0_22px_70px_rgba(0,0,0,0.28)]"
-                >
-                  <img
-                    src={FlutterNecklace}
-                    alt="Flutter Necklace"
-                    className="h-full w-full object-cover"
-                  />
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.94, rotate: 3 }}
-                  whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
-                  viewport={{ once: true, amount: 0.35 }}
-                  transition={{ duration: 1.05, delay: 0.22, ease: luxuryEase }}
-                  className="absolute bottom-[11%] right-[8%] h-[46%] w-[54%] overflow-hidden rounded-[1.5rem] border border-white/25 bg-white shadow-[0_22px_70px_rgba(0,0,0,0.3)]"
-                >
-                  <img
-                    src={goldenSpur}
-                    alt="Golden Spur Bracelet"
-                    className="h-full w-full object-cover"
-                  />
-                </motion.div>
-
-                <motion.div
-                  initial={{ opacity: 0, y: 30, scale: 0.92 }}
-                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                  viewport={{ once: true, amount: 0.35 }}
-                  transition={{ duration: 1.05, delay: 0.34, ease: luxuryEase }}
-                  className="absolute bottom-[8%] left-[10%] h-[34%] w-[36%] overflow-hidden rounded-full border border-white/30 bg-white shadow-[0_20px_60px_rgba(0,0,0,0.32)]"
-                >
-                  <img
-                    src={MoonstonePendant}
-                    alt="Moonstone Pendant Necklace"
-                    className="h-full w-full object-cover"
-                  />
-                </motion.div>
-
-                <div className="absolute left-8 top-8 rounded-full border border-white/20 bg-white/10 px-5 py-2 text-[10px] uppercase tracking-[0.3em] text-white/80 backdrop-blur">
-                  Southern Solstice
-                </div>
-
-                <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-white/5" />
-              </div>
-
-              {/* TEXT SIDE */}
-              <div className="relative flex items-center">
-                <div className="w-full px-8 py-14 md:px-14 md:py-16">
-                  <motion.div
-                    initial={{ opacity: 0, letterSpacing: "0.18em" }}
-                    whileInView={{ opacity: 1, letterSpacing: "0.32em" }}
-                    viewport={{ once: true, amount: 0.45 }}
-                    transition={{ duration: 0.8, ease: luxuryEase }}
-                    className="text-[10px] uppercase text-[#8f472a]/70 md:text-[11px]"
-                  >
-                    Southern Solstice
-                  </motion.div>
-
-                  <motion.h3
-                    initial={{ opacity: 0, y: 24 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.4 }}
-                    transition={{
-                      duration: 0.95,
-                      delay: 0.06,
-                      ease: luxuryEase,
-                    }}
-                    className="mt-5 text-5xl uppercase leading-[0.95] tracking-[0.04em] text-black md:text-7xl"
-                    style={{
-                      fontFamily: '"Durango Western", serif',
-                      fontWeight: 400,
-                    }}
-                  >
-                    New pieces
-                    <br />
-                    have arrived
-                  </motion.h3>
-
-                  <motion.div
-                    initial={{ opacity: 0, scaleX: 0.7 }}
-                    whileInView={{ opacity: 1, scaleX: 1 }}
-                    viewport={{ once: true, amount: 0.45 }}
-                    transition={{
-                      duration: 0.85,
-                      delay: 0.14,
-                      ease: luxuryEase,
-                    }}
-                    className="mt-8 h-px w-full max-w-[190px] origin-left bg-[#8f472a]/25"
-                  />
-
-                  <motion.p
-                    initial={{ opacity: 0, y: 18 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.4 }}
-                    transition={{
-                      duration: 0.9,
-                      delay: 0.16,
-                      ease: luxuryEase,
-                    }}
-                    className="mt-8 max-w-xl text-sm leading-relaxed text-black/62 md:text-base"
-                  >
-                    Discover the first pieces from Southern Solstice — golden
-                    beaded silhouettes, romantic charms, and bold feminine
-                    details inspired by Texas warmth and Alyssa’s Southern
-                    heritage.
-                  </motion.p>
-
-                  <motion.div
-                    initial={{ opacity: 0, y: 14 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.45 }}
-                    transition={{
-                      duration: 0.82,
-                      delay: 0.22,
-                      ease: luxuryEase,
-                    }}
-                    className="mt-7 grid grid-cols-1 gap-3 text-xs uppercase tracking-[0.22em] text-black/45 sm:grid-cols-3"
-                  >
-                    <div className="rounded-full border border-[#c77f45]/25 px-4 py-3 text-center">
-                      Flutter
-                    </div>
-
-                    <div className="rounded-full border border-[#c77f45]/25 px-4 py-3 text-center">
-                      Golden Spur
-                    </div>
-
-                    <div className="rounded-full border border-[#c77f45]/25 px-4 py-3 text-center">
-                      Moonstone Pendant
-                    </div>
-                  </motion.div>
-
-                  <motion.button
-                    type="button"
-                    onClick={handleViewSouthernSolstice}
-                    initial={{ opacity: 0, y: 16 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.45 }}
-                    whileHover={{ y: -2, scale: 1.015 }}
-                    whileTap={{ scale: 0.985 }}
-                    transition={{ duration: 0.32, ease: luxuryEase }}
-                    className="mt-10 inline-flex items-center justify-center rounded-full border border-[#8f472a] px-7 py-3 text-[11px] uppercase tracking-[0.32em] text-[#8f472a] transition hover:bg-[#8f472a] hover:text-white"
-                  >
-                    Explore Golden Spur
-                  </motion.button>
-                </div>
-              </div>
-            </div>
-          </motion.div>
-        </div>
+      {/* NEW YEAR'S SALE */}
+      <section className="relative overflow-hidden border-t border-[#c7a56b]/30 bg-[#211c18] text-[#f4eee5]">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_0%,rgba(199,165,107,0.20),transparent_65%)]" />
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.9, ease: luxuryEase }}
+          className="relative mx-auto max-w-4xl px-6 py-20 text-center md:py-28"
+        >
+          <p className="text-[11px] uppercase tracking-[0.38em] text-[#c7a56b]">
+            A New Year's Celebration
+          </p>
+          <h2 className="mt-5 text-6xl leading-none md:text-8xl"
+              style={{ fontFamily: '"Perandory", serif' }}>
+            25% Off
+          </h2>
+          <p className="mt-4 text-xl uppercase tracking-[0.22em] md:text-2xl">
+            Sitewide
+          </p>
+          <div className="mx-auto mt-7 h-px w-24 bg-[#c7a56b]/60" />
+          <p className="mt-6 text-sm uppercase tracking-[0.24em] text-[#c7a56b]">
+            December 31 – January 2
+          </p>
+          <p className="mx-auto mt-5 max-w-lg text-sm leading-relaxed text-[#f4eee5]/75 md:text-base">
+            Ring in the new year with 25% off the entire collection.
+            A little luxury to start the year beautifully.
+          </p>
+        </motion.div>
       </section>
     </div>
   );
