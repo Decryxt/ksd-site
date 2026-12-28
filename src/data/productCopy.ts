@@ -620,8 +620,6 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
 
       status: "active",
 
-      collection: "southern-solstice",
-
       shortDescription:
         "Vibrant pink beads mingle with polished 18k gold-plated accents in a playful necklace inspired by sun-drenched coastal days.",
 
