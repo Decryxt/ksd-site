@@ -685,6 +685,30 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-lolita-necklace": {
+      price: 100,
+
+      squareVariationId: "YAH2T5YP74LWQ6GOHBKGIHHM",
+
+      status: "active",
+
+      shortDescription:
+        "A luminous pearl pendant adorned with celestial detailing, paired with a golden medallion and a delicate sparkling cross—romantic, meaningful, and effortlessly refined.",
+
+      description:
+        "The Lolita Necklace brings together vintage European romance and contemporary coastal elegance. Suspended from a polished golden paperclip chain, a luminous pearl pendant features an intricate celestial centerpiece surrounded by a halo of sparkling stones. An organic golden medallion and delicate embellished cross introduce an intimate expression of faith and femininity. Rich in texture and quiet symbolism, Lolita feels like a treasured heirloom collected along the Mediterranean coast. Beautiful worn alone or layered with your favorite golden essentials.",
+
+      details: [
+        "Polished golden paperclip chain",
+        "Luminous statement pearl pendant",
+        "Celestial centerpiece with sparkling halo detailing",
+        "Organic golden medallion",
+        "Delicate stone-embellished cross charm",
+        "Vintage European-inspired design",
+        "Designed for effortless layering",
+      ],
+    },
+
     "lucky-star-necklace": {
       price: 55,
 
