@@ -1272,6 +1272,29 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-foxy-earrings": {
+      price: 80,
+
+      squareVariationId: "CTK52NP4OLK6ZDM5VS5QOPQW",
+
+      status: "active",
+
+      shortDescription:
+        "Luminous smoky-grey pearls suspended from polished golden hoops, finished with a delicate sparkling accent—bold, feminine, and effortlessly sophisticated.",
+
+      description:
+        "The Foxy Earrings embody understated glamour with a hint of mystery. Suspended from polished golden huggie hoops, each smoky-grey pearl reveals beautiful iridescent undertones, complemented by a delicate sparkling gemstone accent. The contrast between warm gold and cool, moody pearl tones creates an effortlessly refined silhouette inspired by vintage European elegance. Equally captivating with everyday essentials or an evening ensemble, Foxy brings a sophisticated edge to timeless pearl jewelry.",
+
+      details: [
+        "Polished golden huggie hoops",
+        "Luminous smoky-grey pearl drops",
+        "Delicate sparkling gemstone accents",
+        "Elegant oval connecting links",
+        "Vintage European-inspired silhouette",
+        "Designed for everyday and evening styling",
+      ],
+    },
+
     "cleo-earrings": {
       price: 50,
 
