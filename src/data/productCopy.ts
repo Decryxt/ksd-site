@@ -685,6 +685,30 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "necklace-slug": {
+      price: 85
+
+      squareVariationId: "QH3N4WZ323WSM2YUJJPSMKEW",
+
+      status: "active",
+
+      shortDescription:
+        "A sculptural trio of luminous ivory pearls accented with delicate golden detailing—organic, romantic, and effortlessly coastal.",
+
+      description:
+        "This necklace celebrates the beauty of organic pearl formations through a thoughtfully composed sculptural pendant. Two elongated baroque pearls are arranged above a rounded luminous pearl, separated by polished golden accents and suspended from a delicate gold box chain. The interplay of irregular textures, soft iridescence, and warm golden reflections evokes the effortless elegance of the Mediterranean coastline. Refined yet distinctive, this piece brings a contemporary expression to timeless pearl jewelry, designed to be worn alone or layered with your favorite golden essentials.",
+
+      details: [
+        "Delicate golden box chain",
+        "Two elongated baroque pearls",
+        "Rounded luminous ivory pearl",
+        "Ribbed and polished golden accents",
+        "Sculptural three-pearl pendant",
+        "Organic texture and iridescent finish",
+        "Mediterranean-inspired coastal elegance",
+      ],
+    },
+
     "the-lolita-necklace": {
       price: 100,
 
