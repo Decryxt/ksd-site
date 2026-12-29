@@ -709,6 +709,30 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-harlowe-necklace": {
+      price: 75,
+
+      squareVariationId: "APLWMC7WU6BBWIM3EFMVTH3N",
+
+      status: "active",
+
+      shortDescription:
+        "A striking turquoise-blue pendant framed by sculpted golden beads, blending Southwestern romance with refined everyday luxury.",
+
+      description:
+        "The Harlowe Necklace captures the warmth of desert sunlight and the captivating beauty of turquoise hues. Suspended from a delicate golden box chain, its elongated pendant combines a vibrant turquoise-blue bead with intricately sculpted sunburst beads, ribbed textures, and polished gold accents. The balance of organic veining and luminous golden details creates a distinctly vintage-inspired silhouette. Rooted in Southwestern romance with an elevated coastal sensibility, Harlowe is a timeless statement designed to be treasured, worn alone, or effortlessly layered.",
+
+      details: [
+        "Delicate golden box chain",
+        "Turquoise-blue centerpiece with organic veining",
+        "Intricately sculpted sunburst beads",
+        "Ribbed and polished golden accents",
+        "Elongated statement pendant",
+        "Vintage Southwestern-inspired design",
+        "Designed for effortless layering",
+      ],
+    },
+
     "lucky-star-necklace": {
       price: 55,
 
