@@ -226,7 +226,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
 
       squareVariationId: "FXNVWEQVO25S4SE6XT27EXX4",
 
-      status: "active",
+      status: "sold-out",
 
       collection: "southern-solstice",
 
