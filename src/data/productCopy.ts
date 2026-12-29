@@ -1248,6 +1248,30 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-harlowe-earrings": {
+      price: 80,
+
+      squareVariationId: "YYRLGI4QQHR5VYYER2YF46PH",
+
+      status: "active",
+
+      shortDescription:
+        "Golden drop earrings featuring vibrant turquoise-blue beads and intricately sculpted accents—a refined expression of Southwestern romance.",
+
+      description:
+        "The Harlowe Earrings capture the spirit of sun-drenched landscapes through a beautiful interplay of golden textures and vibrant turquoise hues. Suspended from delicately textured golden hoops, each elongated drop features a rounded turquoise-blue centerpiece framed by sculpted sunburst beads, ribbed detailing, and polished golden accents. Inspired by vintage Southwestern jewelry and contemporary coastal luxury, Harlowe introduces graceful movement and understated dimension to any look. Wear them as a statement on their own or pair them with The Harlowe Necklace for an effortlessly coordinated ensemble.",
+
+      details: [
+        "Textured golden hoop design",
+        "Turquoise-blue beads with organic veining",
+        "Intricately sculpted sunburst detailing",
+        "Ribbed and polished golden accents",
+        "Elongated drop silhouette",
+        "Vintage Southwestern-inspired design",
+        "Pairs beautifully with The Harlowe Necklace",
+      ],
+    },
+
     "cleo-earrings": {
       price: 50,
 
