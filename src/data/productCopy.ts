@@ -685,8 +685,8 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
-    "necklace-slug": {
-      price: 85
+    "the-faye-necklace": {
+      price: 85,
 
       squareVariationId: "QH3N4WZ323WSM2YUJJPSMKEW",
 
