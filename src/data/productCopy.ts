@@ -709,6 +709,30 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
       ],
     },
 
+    "the-foxy-necklace": {
+      price: 80,
+
+      squareVariationId: "W2XTYDFMF6MHZHLVAW5AYL5M",
+
+      status: "active",
+
+      shortDescription:
+        "A luminous smoky-grey pearl suspended from a delicate golden chain, accented with a single sparkling gemstone—minimal, mysterious, and effortlessly elegant.",
+
+      description:
+        "The Foxy Necklace captures the allure of understated glamour through a beautifully minimal silhouette. A rounded smoky-grey pearl hangs from a delicate golden box chain, revealing subtle silvery undertones and a single sparkling gemstone accent. The contrast between cool pearl iridescence and warm golden detailing creates a refined expression of vintage European elegance. Intimate yet distinctive, Foxy transitions effortlessly from everyday styling to sophisticated evening wear. Wear it alone for a quiet statement or pair it with The Foxy Earrings for a beautifully coordinated ensemble.",
+
+      details: [
+        "Delicate golden box chain",
+        "Luminous smoky-grey pearl pendant",
+        "Single round sparkling gemstone accent",
+        "Polished golden bail",
+        "Subtle silvery iridescence",
+        "Minimalist, vintage-inspired silhouette",
+        "Pairs beautifully with The Foxy Earrings",
+      ],
+    },
+
     "the-lolita-necklace": {
       price: 100,
 
