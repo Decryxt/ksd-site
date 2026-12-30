@@ -21,16 +21,27 @@ export default function About() {
             </p>
 
             <p className="mt-6 text-base leading-relaxed text-black/75 break-words">
+              Named in honor of founder Alyssa Brumley Neal’s grandmother,
+              Katherine Sterling carries a deeply personal purpose. Born from love,
+              loss, and a desire to create something meaningful, the brand honors
+              her memory while bringing compassion and visibility to conversations
+              around mental health and suicide prevention. At its heart is a belief
+              that jewelry can carry connection, remembrance, and hope.
+            </p>
+
+            <p className="mt-6 text-base leading-relaxed text-black/75 break-words">
               The collection blends soft coastal femininity with a high-end editorial
               sensibility: luminous pearls, warm gold tones, delicate layers, and
               modern heirloom silhouettes. Whether styled for beach light or city
-              nights, each design is built for longevity and presence.
+              nights, each design invites the wearer to carry a little beauty and
+              meaning into everyday life.
             </p>
 
             <p className="mt-6 text-base leading-relaxed text-black/75 break-words">
               We focus on craftsmanship, balance, and finish — pieces that feel light,
               look elevated, and photograph beautifully. Designed to be worn often,
-              layered effortlessly, and kept for years.
+              layered effortlessly, and treasured for both their beauty and what
+              they represent.
             </p>
 
             <p className="mt-10 text-[11px] uppercase tracking-[0.34em] text-black/60 break-words">
