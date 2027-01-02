@@ -1468,7 +1468,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
     },
 
     "paloma-earrings": {
-      price: 55,
+      price: 65,
 
       stripePriceId: "price_1T8ZfKQfJ3BDSPk89sIfNvIF",
 
