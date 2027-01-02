@@ -271,7 +271,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
     },
 
     "beaded-cross-choker": {
-      price: 45,
+      price: 60,
 
       squareVariationId: "Q5CPCVIU4ZIL2DUHYFJ6ZAQG",
 
@@ -340,7 +340,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
     },
 
     "shes-from-texas-necklace": {
-      price: 45,
+      price: 60,
 
       squareVariationId: "P5TJI4Y7RBGX46EAYQWX6EON",
 
@@ -855,11 +855,11 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
     },
 
     "aussie-pearl-bracelet": {
-      price: 55,
+      price: 70,
 
       squareVariationId: "NMNHS7GZDT7VXLWHMZ7OKQMA",
 
-      status: "sold-out",
+      status: "active",
 
       collection: "golden-hour-muse",
 
@@ -1001,7 +1001,7 @@ export const productCopy: Partial<Record<CategoryKey, Record<string, ProductCopy
     },
 
     "betty-bracelet": {
-      price: 50,
+      price: 60,
 
       squareVariationId: "X3PETJQC625Y4HM5P3TMROEB",
 
